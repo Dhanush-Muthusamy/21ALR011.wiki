@@ -1,12 +1,26 @@
 Welcome to the 21ALR011 wiki!
 1. Initialized Git repository git-demo-devops on drive D:, added and committed 21alr011.txt file with initial content using git add and git commit -m "txt file committed", confirming creation and initial commit with commit hash 3ad6b4c.
 
+
 ![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/bac5a3ac-0a6a-472a-b9c6-25e6453fd58c)
+
 
 2. Set global Git configurations for user name and email, added GitHub repository as remote origin, renamed branch to main with git branch -M main, and pushed local commits to GitHub repository, establishing tracking for future synchronization.
 
+
 ![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/74fc6726-13e8-4fda-9fd6-a493b591e37e)
+
 
 3.Switched to a new branch named Dept from main, edited 21alr011.txt with vim, added and committed changes with message "Dept value Added", and pushed the Dept branch to GitHub, setting up tracking and prompting to create a pull request for further collaboration.
 
+
 ![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/a16bede0-b2d4-4043-862b-1cc4ff107fcc)
+
+
+4. Enabled branch protection on the main branch in GitHub settings, requiring all changes to be made via pull requests from non-protected branches like 
+Dept before merging, ensuring code review and quality control.
+
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/565c8e3f-451a-4aa5-83dc-0f822270ff0f)
+
+5.
