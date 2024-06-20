@@ -34,4 +34,13 @@ Dept before merging, ensuring code review and quality control.
 
 ![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/c1671a87-9938-4a5e-a4ba-e7349caffc63)
 
+6.After committing changes to 21alr011.txt, the GitHub Actions pipeline executed successfully, confirming the updates. This ensures continuous integration with proper validation of file modifications, enhancing workflow reliability and project development efficiency.
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/cdd38b0f-7067-4892-bdee-1bcebbab2ddd)
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/192a53ec-f985-4e1a-a6c9-695608b3aa35)
+
+The recent commit to 21alr011.txt was successfully validated by the GitHub Actions pipeline, demonstrating effective CI integration. This process ensures reliability in code updates and contributes to streamlined project development and quality assurance practices.
+
+
 
