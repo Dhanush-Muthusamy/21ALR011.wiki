@@ -27,3 +27,11 @@ Dept before merging, ensuring code review and quality control.
 
 ![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/0ae5ad12-f7b4-47a0-8334-df18fbc172ae)
 
+6. The pull request has been successfully approved by arunkumarmtp17 on GitHub, signaling readiness for merging. The approval ensures that changes made in the Dept branch, including 21alr011.txt, meet review standards before integration into the main branch. This collaborative process enhances code quality and maintains project integrity.
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/bff65dfe-b87d-47fd-a57c-a31043e6d9f2)
+
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/c1671a87-9938-4a5e-a4ba-e7349caffc63)
+
+
