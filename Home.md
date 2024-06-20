@@ -23,4 +23,7 @@ Dept before merging, ensuring code review and quality control.
 
 ![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/565c8e3f-451a-4aa5-83dc-0f822270ff0f)
 
-5.
+5. Added arunkumarmtp17 as a collaborator to the GitHub repository 21ALR011 and successfully completed a pull request from the Dept branch, facilitating collaboration and code review before merging into the protected main branch.
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/0ae5ad12-f7b4-47a0-8334-df18fbc172ae)
+
