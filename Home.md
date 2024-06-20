@@ -3,4 +3,10 @@ Welcome to the 21ALR011 wiki!
 
 ![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/bac5a3ac-0a6a-472a-b9c6-25e6453fd58c)
 
-2.
+2. Set global Git configurations for user name and email, added GitHub repository as remote origin, renamed branch to main with git branch -M main, and pushed local commits to GitHub repository, establishing tracking for future synchronization.
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/74fc6726-13e8-4fda-9fd6-a493b591e37e)
+
+3.Switched to a new branch named Dept from main, edited 21alr011.txt with vim, added and committed changes with message "Dept value Added", and pushed the Dept branch to GitHub, setting up tracking and prompting to create a pull request for further collaboration.
+
+![image](https://github.com/Dhanush-Muthusamy/21ALR011/assets/158316664/a16bede0-b2d4-4043-862b-1cc4ff107fcc)
